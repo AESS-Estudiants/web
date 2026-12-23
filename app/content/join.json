@@ -2,10 +2,10 @@
   "hero": {
     "badge": "Comença a participar",
     "title": "Uneix-te",
-    "description": "Vols conèixer AESS, veure el taller o participar en projectes? Pots acostar-te al teu ritme o apuntar-te a una jornada de portes obertes."
+    "description": "Vols conèixer AESS, veure el taller o participar en projectes? Pots acostar-te al teu ritme i sense compromís."
   },
   "options": {
-    "title": "Dues maneres de començar",
+    "title": "Com començar",
     "subtitle": "No cal tenir coneixements previs ni venir amb una idea tancada. La millor manera d'entendre AESS és conèixer-nos, veure què fem i decidir com t'agradaria participar.",
     "items": [
       {
@@ -26,6 +26,7 @@
         }
       },
       {
+        "hidden": true,
         "icon": "door-open",
         "eyebrow": "Proper event",
         "title": "Jornada de portes obertes",

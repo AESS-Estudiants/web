@@ -11,7 +11,9 @@ export function Hero({ hero }: { hero: Home['hero'] }) {
     <section className={styles.hero} aria-labelledby="inici-title">
       <div className={styles.inner}>
         <div className={styles.text}>
-          {hero.badge && <Badge icon={ICONS[hero.badge.icon]}>{hero.badge.label}</Badge>}
+          {hero.badge && !hero.badge.hidden && (
+            <Badge icon={ICONS[hero.badge.icon]}>{hero.badge.label}</Badge>
+          )}
           <h1 id="inici-title" className={styles.title}>
             <span className={styles.accent}>{accent}</span> <span>{rest}</span>
           </h1>

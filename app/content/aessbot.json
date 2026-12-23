@@ -40,8 +40,8 @@
     "event": {
       "name": "AESSBot 2027",
       "description": "La competició de robòtica més esperada de la UPC. Apunta el teu equip avui perquè les places són limitades i es tanquen aviat.",
-      "startDate": "2027-05-12T11:00:00+02:00",
-      "endDate": "2027-05-12T15:00:00+02:00",
+      "startDate": "2027-05-05T11:00:00+02:00",
+      "endDate": "2027-05-05T15:00:00+02:00",
       "location": {
         "name": "Plaça Telecomunicacions",
         "address": "Campus Nord UPC, Barcelona"
@@ -222,7 +222,7 @@
           "location": "Campus Nord, UPC"
         },
         {
-          "date": "12 Mai 2027",
+          "date": "5 Mai 2027",
           "time": "11:00 - 15:00",
           "icon": "trophy",
           "title": "Final AESSBot 2027",
@@ -286,7 +286,7 @@
             {
               "icon": "calendar",
               "question": "Quan és la competició?",
-              "answer": "La gran final de l'AESSBot 2027 tindrà lloc el 12 de maig de 2027 al Campus Nord de la UPC."
+              "answer": "La gran final de l'AESSBot 2027 tindrà lloc el 5 de maig de 2027 al Campus Nord de la UPC."
             },
             {
               "icon": "trophy",
