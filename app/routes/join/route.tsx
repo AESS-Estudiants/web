@@ -10,7 +10,7 @@ export function meta(_: Route.MetaArgs) {
     ...pageMeta({
       title: 'Uneix-te',
       description:
-        'Vols conèixer AESS, veure el taller o participar en projectes? Pots acostar-te al teu ritme o apuntar-te a una jornada de portes obertes.',
+        'Vols conèixer AESS, veure el taller o participar en projectes? Pots acostar-te al teu ritme i sense compromís.',
       path: '/uneix-te',
     }),
     { 'script:ld+json': breadcrumbJsonLd('Uneix-te', '/uneix-te') },
