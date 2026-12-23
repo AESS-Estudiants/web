@@ -6,6 +6,7 @@ import type { Join } from '~/content/schemas'
 import styles from './Options.module.css'
 
 export function Options({ options }: { options: Join['options'] }) {
+  const items = options.items.filter((option) => !option.hidden)
   return (
     <Section tone="alt" id="com-comencar" labelledBy="com-comencar-title">
       <SectionHeader
@@ -14,8 +15,8 @@ export function Options({ options }: { options: Join['options'] }) {
         subtitle={options.subtitle}
         className={styles.header}
       />
-      <div className={styles.grid}>
-        {options.items.map((option) => (
+      <div className={items.length > 1 ? styles.grid : undefined}>
+        {items.map((option) => (
           <article key={option.title} className={styles.card}>
             <span className={styles.iconBox}>
               <Icon icon={ICONS[option.icon]} size={22} />

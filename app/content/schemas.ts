@@ -86,7 +86,10 @@ export const site = z.object({
 
 export const home = z.object({
   hero: z.object({
-    badge: z.object({ icon: iconName, label: z.string().min(1) }).optional(),
+    /** Note above the title, such as the next open day. `hidden` keeps it for later without showing it */
+    badge: z
+      .object({ icon: iconName, label: z.string().min(1), hidden: z.boolean().optional() })
+      .optional(),
     title: z.tuple([z.string().min(1), z.string().min(1)]),
     description: z.string().min(1),
     actions: z.array(action).max(2),
@@ -218,6 +221,8 @@ export const join = z.object({
     items: z
       .array(
         z.object({
+          /** Keeps the option for later without showing it, such as an open day that has passed */
+          hidden: z.boolean().optional(),
           icon: iconName,
           eyebrow: z.string().min(1),
           title: z.string().min(1),
